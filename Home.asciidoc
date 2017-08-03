@@ -9,3 +9,5 @@ http://www.cnblogs.com/xishuai/p/ef7-develop-note.html
 https://github.com/aspnet/EntityFramework
 
 http://www.cnblogs.com/VolcanoCloud/p/4517310.html
+
+http://www.cnblogs.com/daxnet/archive/2010/08/10/1796271.html
