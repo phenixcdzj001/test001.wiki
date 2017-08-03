@@ -13,4 +13,8 @@ http://www.cnblogs.com/VolcanoCloud/p/4517310.html
 http://www.cnblogs.com/daxnet/archive/2010/08/10/1796271.html
 
 http://www.cnblogs.com/libingql/p/3330880.html
+
 Enable-Migrations -ContextTypeName ConsoleApplication1.abc
+
+
+Update-Database –TargetMigration:InitialCreate
