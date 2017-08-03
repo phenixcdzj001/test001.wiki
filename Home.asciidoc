@@ -1,0 +1,9 @@
+http://www.cnblogs.com/easygame/p/4447457.html
+http://www.cnblogs.com/chenlinzhi/p/3757936.html
+http://www.cnblogs.com/Wayou/archive/2012/09/20/EF_CodeFirst.html
+http://www.cnblogs.com/libingql/p/3351275.html
+http://www.cnblogs.com/lsxqw2004/archive/2009/05/31/1495240.html
+http://www.cnblogs.com/CreateMyself/p/4787856.html#3746847
+http://www.cnblogs.com/CreateMyself/p/4739922.html
+http://www.cnblogs.com/xishuai/p/ef7-develop-note.html
+https://github.com/aspnet/EntityFramework
