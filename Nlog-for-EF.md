@@ -86,9 +86,7 @@
 >                        command.CommandText));
 >            }
 >        }
->
->
->    }
+>     }
 
 
 # EntityDbContext
@@ -97,4 +95,4 @@
 >   	 {
 >   	 	//使用NLog打印
 >   	 	DbInterception.Add(new NLogCommandInterceptor());
->  	 }
+>        }
