@@ -16,12 +16,12 @@
 >			<logger name="*" minlevel="Trace" writeTo="file" />
 >			<logger name="Microsoft.*" minlevel="Trace" writeTo="blackhole" final="true" />
 >		  </rules> 
->	</nlog>
+>     </nlog>
 
 
 # NLogCommandInterceptor.cs
 
->      public class NLogCommandInterceptor : IDbCommandInterceptor
+>     public class NLogCommandInterceptor : IDbCommandInterceptor
 >     {
 >
 >        private static readonly Logger Logger = LogManager.GetCurrentClassLogger();
@@ -97,4 +97,4 @@
 >   	 {
 >   	 	//使用NLog打印
 >   	 	DbInterception.Add(new NLogCommandInterceptor());
->  	  }
+>  	 }
