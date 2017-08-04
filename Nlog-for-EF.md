@@ -18,6 +18,7 @@
 >		  </rules> 
 >	</nlog>
 
+
 # NLogCommandInterceptor.cs
 
 >    public class NLogCommandInterceptor : IDbCommandInterceptor
@@ -91,9 +92,9 @@
 
 
 # EntityDbContext
->  	 public EntityDbContext()
->           : base("name=test2")
->  	 {
->  	 	//使用NLog打印
->  	 	DbInterception.Add(new NLogCommandInterceptor());
->  	 }
+>   	 public EntityDbContext()
+>            : base("name=test2")
+>   	 {
+>   	 	//使用NLog打印
+>   	 	DbInterception.Add(new NLogCommandInterceptor());
+>  	  }
