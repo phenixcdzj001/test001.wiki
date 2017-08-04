@@ -21,7 +21,7 @@
 
 # NLogCommandInterceptor.cs
 
->>     public class NLogCommandInterceptor : IDbCommandInterceptor
+>      public class NLogCommandInterceptor : IDbCommandInterceptor
 >     {
 >
 >        private static readonly Logger Logger = LogManager.GetCurrentClassLogger();
