@@ -18,6 +18,7 @@
 >		  </rules> 
 >	</nlog>
 
+>>
 
 # NLogCommandInterceptor.cs
 
