@@ -8,6 +8,7 @@ http://www.cnblogs.com/CreateMyself/p/4739922.html
 http://www.cnblogs.com/xishuai/p/ef7-develop-note.html
 https://github.com/aspnet/EntityFramework
 
+Vue.js 前端开发 快速入门与专业应用
 http://www.cnblogs.com/VolcanoCloud/p/4517310.html
 
 http://www.cnblogs.com/daxnet/archive/2010/08/10/1796271.html
