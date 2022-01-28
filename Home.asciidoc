@@ -1,3 +1,10 @@
+jd-gui
+typora
+Axure RP
+ScreenToGif
+Zotero【阅读器】
+
+
 https://xiaomi-info.github.io/2020/01/02/distributed-transaction/
 
 
