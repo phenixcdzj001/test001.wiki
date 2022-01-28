@@ -4,6 +4,7 @@ Axure RP
 ScreenToGif
 Zotero【阅读器】
 Beyond Compare
+Cmder
 ----
 
 ----
