@@ -52,3 +52,15 @@ Mockito PowerMock
 1.8.1 & 1.8.2 1.3.5
 1.8 1.3
 1.7 1.2.5
+
+----git命令
+
+拉取并创建upstream的远程分支：
+git checkout -b xxxx（本地分支名称） upstream/yyyy(远程分支的名称)
+
+把新建的本地分支push到个人仓库，远程分支与本地分支同名（当然可以随意起名）：
+$ git push origin xxxx:xxxx
+
+
+修改本地与个人fork仓库的关联：
+git branch --set-upstream-to=origin/xxxx  xxxx
